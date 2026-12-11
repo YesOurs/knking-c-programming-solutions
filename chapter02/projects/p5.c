@@ -8,7 +8,7 @@ int main(void) {
 
     int polynom = 3*x*x*x*x*x + 2*x*x*x*x - 5*x*x*x - x*x + 7*x - 6;
 
-    printf("x: %d\n", polynom);
+    printf("Result: %d\n", polynom);
 
     return 0;
 }
