@@ -7,4 +7,6 @@ int main(void) {
     scanf("%f", &amount);
 
     printf("With tax added: $%.2f\n", amount * 105 / 100);
+
+    return 0;
 }
